@@ -1,0 +1,105 @@
+/* Theme provided by user: dark earth-tone */
+:root {
+    --primary: #8B4513; /* African earth tone */
+    --secondary: #FFD700; /* Gold */
+    --accent: #9370DB; /* Purple */
+    --text: #FFFFFF;
+    --background: #1A1A2E;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Georgia', serif;
+    background-color: var(--background);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.45;
+}
+
+/* Page header */
+header {
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Titles */
+h1 {
+    font-size: 2.5em;
+    margin: 0;
+    color: var(--secondary);
+}
+
+/* Content sections */
+section {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 10px;
+    border-left: 5px solid var(--accent);
+}
+
+/* Lists */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    margin-bottom: 0.5rem;
+    padding-left: 0.25rem;
+}
+
+li:before {
+    content: "✓ ";
+    color: var(--secondary);
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* Links and accents */
+a {
+    color: var(--secondary);
+    text-decoration: underline;
+}
+a:focus, a:hover {
+    text-decoration: none;
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(255,215,0,0.12);
+    border-radius: 6px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 40px;
+    background: var(--primary);
+    margin-top: 60px;
+    color: var(--text);
+}
+
+/* Small screen adjustments */
+@media (max-width: 768px) {
+    h1 { font-size: 1.8em; }
+    section { margin: 20px 10px; padding: 16px; }
+}
+
+/* Accessible focus-visible */
+:focus { outline: none; }
+:focus-visible {
+    outline: 3px solid rgba(147,112,219,0.22);
+    outline-offset: 2px;
+    border-radius: 6px;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+}
